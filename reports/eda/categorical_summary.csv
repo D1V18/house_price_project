@@ -1,0 +1,44 @@
+,count,unique,top,freq
+MS Zoning,2930,7,RL,2273
+Street,2930,2,Pave,2918
+Alley,198,2,Grvl,120
+Lot Shape,2930,4,Reg,1859
+Land Contour,2930,4,Lvl,2633
+Utilities,2930,3,AllPub,2927
+Lot Config,2930,5,Inside,2140
+Land Slope,2930,3,Gtl,2789
+Neighborhood,2930,28,NAmes,443
+Condition 1,2930,9,Norm,2522
+Condition 2,2930,8,Norm,2900
+Bldg Type,2930,5,1Fam,2425
+House Style,2930,8,1Story,1481
+Roof Style,2930,6,Gable,2321
+Roof Matl,2930,8,CompShg,2887
+Exterior 1st,2930,16,VinylSd,1026
+Exterior 2nd,2930,17,VinylSd,1015
+Mas Vnr Type,1155,4,BrkFace,880
+Exter Qual,2930,4,TA,1799
+Exter Cond,2930,5,TA,2549
+Foundation,2930,6,PConc,1310
+Bsmt Qual,2850,5,TA,1283
+Bsmt Cond,2850,5,TA,2616
+Bsmt Exposure,2847,4,No,1906
+BsmtFin Type 1,2850,6,GLQ,859
+BsmtFin Type 2,2849,6,Unf,2499
+Heating,2930,6,GasA,2885
+Heating QC,2930,5,Ex,1495
+Central Air,2930,2,Y,2734
+Electrical,2929,5,SBrkr,2682
+Kitchen Qual,2930,5,TA,1494
+Functional,2930,8,Typ,2728
+Fireplace Qu,1508,5,Gd,744
+Garage Type,2773,6,Attchd,1731
+Garage Finish,2771,3,Unf,1231
+Garage Qual,2771,5,TA,2615
+Garage Cond,2771,5,TA,2665
+Paved Drive,2930,3,Y,2652
+Pool QC,13,4,Ex,4
+Fence,572,4,MnPrv,330
+Misc Feature,106,5,Shed,95
+Sale Type,2930,10,WD ,2536
+Sale Condition,2930,6,Normal,2413
